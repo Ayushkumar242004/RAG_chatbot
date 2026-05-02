@@ -1,0 +1,72 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Media & static (optional depending on setup)
+media/
+staticfiles/
+
+# Environment variables
+.env
+.env.*
+
+# VS Code / PyCharm / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Migrations (optional - only if you want clean repo, else remove this)
+**/migrations/*
+!**/migrations/__init__.py
+
+# Collected static files
+/staticfiles/
+
+# Coverage / testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Celery / Redis (if used)
+celerybeat-schedule
+*.pid
+
+# Logs
+logs/
+*.log
+
+# Docker (optional)
+docker-compose.override.yml
+
+# Node modules (if frontend included)
+node_modules/
+
+# Secrets / keys
+*.pem
+*.key
+
+# Backup files
+*.bak
+*.old
+
+# Temporary files
+*.tmp
+*.temp
